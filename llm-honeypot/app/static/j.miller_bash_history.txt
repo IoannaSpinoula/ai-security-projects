@@ -1,0 +1,7 @@
+ssh j.miller@10.0.4.55
+sudo systemctl restart postgresql
+cat /var/log/postgresql/postgresql-14-main.log
+nano ~/.bashrc
+scp j.miller@10.0.4.20:/var/www/wiki/.env.staging .
+ping 10.0.4.45
+history | tail -n 20 > history_dump.txt

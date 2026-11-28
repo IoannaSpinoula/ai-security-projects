@@ -1,0 +1,9 @@
+services:
+  web:
+    image: stratos-core:latest
+    environment:
+      - DATABASE_URL=postgres://stratos_admin:TempStagingPass2026!@10.0.4.55:5432/core
+  worker:
+    image: stratos-worker:latest
+    depends_on:
+      - web
